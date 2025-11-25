@@ -8,5 +8,4 @@
     if ($hasil) {
         header("location:../../konten/datakunjungan/kunjungan.php");
     }
-
 ?>
